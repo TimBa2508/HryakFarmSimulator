@@ -1,1 +1,1 @@
-# HryakFarmSimualtor.github.io
+# HryakFarmSimulator.github.io
